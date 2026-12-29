@@ -13,7 +13,7 @@ I believe in the power of a **2-bit brain with 64-bit dreams**. My motto? *Wdym,
 
 ## Skills & Technologies
 
-[![My Skills](https://skillicons.dev/icons?i=cpp,python,html,css,js,ts,react,nextjs,postgres,git,github,postman&perline=10)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=cpp,python,js,ts,html,css,react,postgres,git,github,postman&perline=10)](https://skillicons.dev)
 
 ## Top Projects
 
